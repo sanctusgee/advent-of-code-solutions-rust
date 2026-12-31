@@ -13,7 +13,12 @@ Built using the [Advent of Code Rust Template](https://github.com/sanctusgee/adv
 All 25 days completed! See [Year 2024 README](aoc-lib/src/year2024/Year2024_README.md) for details.
 
 ### Year 2025
-Work in progress. See solutions in `aoc-lib/src/year2025/`.
+All 25 days completed!. See solutions in `aoc-lib/src/year2025/`.
+
+![aoc2025_completed.png](../../../images/aoc2025_completed.png)
+
+### Year 2026
+In progress. See solutions in `aoc-lib/src/year2026/`.
 
 ## Running Solutions
 
